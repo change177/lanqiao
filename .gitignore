@@ -1,0 +1,12 @@
+﻿# 编译产物
+*.exe
+*.o
+
+# 编辑器/系统
+.vscode/
+Thumbs.db
+desktop.ini
+
+# 我自己的临时脚本
+_*.py
+_check.c
